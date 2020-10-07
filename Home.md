@@ -1,4 +1,4 @@
-Project backlog
+Product backlog
 
 UML diagrams
 
