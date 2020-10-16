@@ -2,4 +2,4 @@
 
 [[UML Diagrams]]
 
-[[UI Mockups]]
+[[UI Mockups and Storyboards]]
