@@ -1,5 +1,1 @@
-![](https://raw.githubusercontent.com/CMPUT301F20T19/lendz/master/doc/ProjectStoryBoard.svg)
-![](https://raw.githubusercontent.com/CMPUT301F20T19/lendz/master/doc/ProjectStoryBoard2.svg)
-![](https://raw.githubusercontent.com/CMPUT301F20T19/lendz/master/doc/ProjectStoryBoard3.svg)
-![](https://raw.githubusercontent.com/CMPUT301F20T19/lendz/master/doc/ProjectStoryBoard4.svg)
-![](https://raw.githubusercontent.com/CMPUT301F20T19/lendz/master/doc/ProjectStoryBoard5.svg)
+[See the storyboards here (PDF)](https://github.com/CMPUT301F20T19/lendz/raw/master/doc/ProjectStoryboard.pdf)
