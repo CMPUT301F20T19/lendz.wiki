@@ -1,1 +1,1 @@
-[See the storyboards here (PDF)](https://github.com/CMPUT301F20T19/lendz/raw/master/doc/ProjectStoryboard.pdf)
+[See the storyboards here (PDF)](https://github.com/CMPUT301F20T19/lendz/blob/master/doc/ProjectStoryboard.pdf)
