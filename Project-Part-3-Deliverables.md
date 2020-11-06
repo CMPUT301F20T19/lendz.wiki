@@ -2,7 +2,7 @@
 Check out the `master` branch.
 
 # Code Documentation
-[See here for online javadocs.]()
+[See here for online javadocs.](https://cmput301f20t19.github.io/lendz/javadoc/)
 
 # Product Backlog, UML Diagrams, UI Mockups and Storyboards
 [[See here for links to these. | Home]]
