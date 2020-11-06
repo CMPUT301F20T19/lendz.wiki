@@ -1,0 +1,11 @@
+# Code Base
+Check out the `master` branch.
+
+# Code Documentation
+[See here for online javadocs.]()
+
+# Product Backlog, UML Diagrams, UI Mockups and Storyboards
+[[See here for links to these. | Home]]
+
+# Sprint Planning and Reviews
+[See issues under first milestone.](https://github.com/CMPUT301F20T19/lendz/issues?q=is%3Aissue+milestone%3A%22Set+1+-+Basic+book+functionality+for+owners%2C+user+profiles%2C+and+searching%22+") Issue assignees are those that worked on them.
